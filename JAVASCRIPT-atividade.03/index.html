@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Atividade 03</title>
+</head>
+<body>
+  <h1>Atividade 03 - JavaScript</h1>
+
+
+  <section>
+    <h2>Questão 1 — Converter Distância</h2>
+    <button onclick="converterDistancia()">Converter Distância</button>
+    <p id="resDist"></p>
+  </section>
+
+ 
+  <section>
+    <h2>Questão 2 — Converter Temperatura</h2>
+    <button onclick="converterTemperatura()">Converter Temperatura</button>
+    <p id="resTemp"></p>
+  </section>
+
+  <script>
+    function converterDistancia() {
+      let m = Number(prompt("Digite a distância em metros:"));
+
+      let km = m / 1000;
+      let hm = m / 100;
+      let dam = m / 10;
+      let dm = m * 10;
+      let cm = m * 100;
+      let mm = m * 1000;
+
+      document.getElementById("resDist").innerHTML =
+        m + " m corresponde a:<br>" +
+        km + " km<br>" +
+        hm + " hm<br>" +
+        dam + " dam<br>" +
+        dm + " dm<br>" +
+        cm + " cm<br>" +
+        mm + " mm";
+    }
+
+    function converterTemperatura() {
+      let c = Number(prompt("Digite a temperatura em °C:"));
+
+      let k = c + 273.15;
+      let f = (c * 9/5) + 32;
+
+      document.getElementById("resTemp").innerHTML =
+        c + " °C corresponde a:<br>" +
+        k + " K<br>" +
+        f + " °F";
+    }
+  </script>
+</body>
+</html>
